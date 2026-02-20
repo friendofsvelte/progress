@@ -97,11 +97,6 @@ Use `@source` to explicitly register source paths relative to the stylesheet:
 
 ---
 
-Sure! Here's a **cute** and **fun** way to let them know they **can** customize the navigation logic, but *seriously,
-why would they?* because **this component is already perfect!** 😎✨
-
----
-
 ### **🎨 Custom component (but like, do you even need to?)** 💅
 
 Okay, okay—*we get it.* You love control. You want to tweak everything.
